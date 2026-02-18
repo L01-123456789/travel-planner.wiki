@@ -1,34 +1,33 @@
-Project Name: Travel Planner
+Travel Planner
 
 Slogan: Always with you!
 
 Overview
 
-Travel Planner is a mobile application designed to help you schedule your journey and solve post-trip problems. The project aims to give you an overview about your destination you go while recommending the best places or service you can receive without a sweat. Moreover, it can help you set up plans, fees for your trip, allowing you to enjoy your journey.
+Travel Planner is a mobile application designed to assist users in organizing their journeys and managing post trip activities. The application provides comprehensive information about travel destinations while recommending suitable places and services. It also enables users to create detailed travel plans and manage trip expenses, allowing them to enjoy their journey with greater convenience and confidence.
 
 Purpose
 
-The primary purpose of Travel Planner is to help you quickly getting review, set up plans and handle problem like fees. The project seeks to:
+The primary purpose of Travel Planner is to help users quickly access destination reviews, create structured travel plans, and manage travel related issues such as expenses. The project seeks to:
 
-Provide set up a plan maker that interactive, user-friendly, non-prompting for non-tech user.
+Provide an interactive and user friendly planning tool that is accessible to non technical users.
 
-Improve the quality of your choices by generating detailed schedule based on your choice with time table for each day you stay with some tips from existed dataset.
+Improve decision making by generating detailed daily schedules based on user preferences, including time tables and practical travel tips derived from existing datasets.
 
-Allow all members to share their comment for each activity, host can use our tools to generate recommend choices so that it suitable with the most comment.
+Enable group members to share comments on each planned activity, while allowing trip hosts to use built in tools to generate recommendations that align with collective feedback.
 
-Simplify post-trip problem such as journey fees, etc.
+Simplify post trip processes, including expense tracking and related administrative tasks.
 
 Goals
 
 The main goals of the project include:
 
-Developing a user friendly and intuitive interface
+Developing a user friendly and intuitive interface.
 
-Ensuring reliability and performance
+Ensuring reliability and high performance.
 
-Delivering measurable value to users
+Delivering measurable value to users.
 
-Supporting scalability for future development
+Supporting scalability for future development.
 
-Focusing on support Vietnamese user
-
+Providing strong support for Vietnamese users.
