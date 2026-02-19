@@ -1,2 +1,2 @@
 Trip Planner — Project Wiki
-Navigation: [Project Overview](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#1-project-overview) | [Market Research](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#2-market-research) | [Business Canvas](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#3-business-canvas) | [MVP Features](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#4-mvp-features) | [User Flows](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#5-user-flows) | [Agent Flow](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#7-agent-flow)
+Welcome to the wiki of Travel Planner
