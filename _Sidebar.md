@@ -9,6 +9,6 @@ Navigation:
 
 [MVP Features](https://github.com/L01-123456789/travel-planner/wiki/MVP-features)
 
-[User Flows](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#5-user-flows)
+[User Flows](https://github.com/L01-123456789/travel-planner/wiki/User-Flows)
 
-[Agent Flow](https://github.com/L01-123456789/travel-planner/blob/main/WIKI.md#7-agent-flow)
+[Agent Flow](https://github.com/L01-123456789/travel-planner/wiki/Agent-Flow)
